@@ -7,8 +7,8 @@
 
 | パス | 説明 |
 |---|---|
-| `C:\Users\ytets\kotetsu-work-ai-skills` | **推奨の作業パス**（ジャンクション） |
-| `C:\Users\ytets\work-ai-skills` | 実体フォルダ（同じ中身） |
+| `%USERPROFILE%\kotetsu-work-ai-skills` | **推奨の作業パス**（ジャンクション） |
+| `%USERPROFILE%\work-ai-skills` | 実体フォルダ（同じ中身） |
 | リモート | https://github.com/Ted0321/kotetsu-work-ai-skills |
 
 X運用リポジトリ `x_twitter` とは **別** です。  
@@ -38,14 +38,14 @@ cd kotetsu-work-ai-skills
 ### 最新を取る（pull）
 
 ```bash
-cd C:\Users\ytets\kotetsu-work-ai-skills
+cd "$HOME/kotetsu-work-ai-skills"
 git pull origin main
 ```
 
 ### スキルを追加・更新して上げる（push）
 
 ```bash
-cd C:\Users\ytets\kotetsu-work-ai-skills
+cd "$HOME/kotetsu-work-ai-skills"
 
 # 1) 編集（または scripts で骨格作成）
 # 2) 確認
@@ -138,5 +138,5 @@ gh auth login
 ```
 
 ### どのフォルダが正か分からない
-Explorer で `C:\Users\ytets\kotetsu-work-ai-skills` を開けばOK。  
+Explorer で `%USERPROFILE%\kotetsu-work-ai-skills` を開けばOK。  
 中身は `work-ai-skills` と同じです。
