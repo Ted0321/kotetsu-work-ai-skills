@@ -137,6 +137,6 @@ Issue / PR 歓迎です（日本語でOK）。
 
 ## 開発者向け（ローカル）
 
-- 作業フォルダ: `C:\Users\ytets\kotetsu-work-ai-skills`
+- 作業フォルダ: `%USERPROFILE%\kotetsu-work-ai-skills`
 - 手順: [docs/LOCAL_DEV.md](./docs/LOCAL_DEV.md)
 - 新規スキル: `bash scripts/new-skill.sh <id> [タイトル]`
